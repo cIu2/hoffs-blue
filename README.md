@@ -28,7 +28,11 @@ ${\textsf{\color{#0043ff}it that he him}}$ | ${\textsf{\color{#0043ff}male terms
 
 ${\textsf{\color{#0043ff}Now playing...}}$
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31rkzc4linzxbsxayhxubhgmct54&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=0006bd&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31rkzc4linzxbsxayhxubhgmct54&redirect=true) <img src="https://64.media.tumblr.com/0625f3e4976d358963d2ac88f7d1be8b/2e8bbf73f7d6ad71-08/s640x960/ee2a2ec21390f3e86884f45d422ba3c4327d9ecc.gifv" width="70px">
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rkzc4linzxbsxayhxubhgmct54&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=1f4bff&bar_color_cover=false">
+  </a>
+</p>
 
 <br><img src="https://64.media.tumblr.com/d13a591b006c80ef28fae3a03148fc02/514d52d2b4d412c8-c4/s2048x3072/3b8c33bf4f5783aeb3bff9cbac423c3cf52515ed.pnj" width="400px">
 
@@ -36,6 +40,6 @@ gif
 
 <br><img src="https://64.media.tumblr.com/5b0a05e348e9722a10a53ddd06b467a6/3626127843ca9f5e-94/s2048x3072/da93d4991fc1ab976eced86a69f5009d5d2b0f4f.pnj" width="460px">
 
-<br/>![](https://komarev.com/ghpvc/?username=UnforseenThreat&style=flat-square&color=151515&style=for-the-badge&abbreviated=true&label=󠁪󠁪󠁝󠁝yo_mama.)
+<br/>![](https://komarev.com/ghpvc/?username=UnforseenThreat&style=flat-square&color=151515&style=for-the-badge&abbreviated=true&label=󠁪󠁪󠁝󠁝eeeueuughh.)
 
 <img src="https://64.media.tumblr.com/35217a9aaa59eec751dfd221eec63539/ab306451e186484a-21/s2048x3072/a3f1a3ca883ae8d91b90195e76d7bb674dcd2dea.pnj" width="800px" height="60px">
